@@ -1,4 +1,4 @@
-{
+`{
   payload: {
     channels: {
       1: {
@@ -67,4 +67,4 @@
     },
     email: "lipsum@gmail.com",
   }
-}
+}`
