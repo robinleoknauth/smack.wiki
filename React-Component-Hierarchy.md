@@ -45,7 +45,12 @@ UserIndex
 
 ## 5) DM New
 
-## DMForm and DMFormContainer
+### DMForm and DMFormContainer
  - Extra: UserSearch
  - UserIndex
 
+
+### 6) Message Thread
+
+ - MessageThread + container
+   + MessageIndex
