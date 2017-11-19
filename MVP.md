@@ -1,4 +1,4 @@
-Slack MVPs
+### Slack MVPs
 
 Live chat
 Users should be able to chat with each other.
