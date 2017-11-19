@@ -9,3 +9,15 @@ EmailFormContainer + EmailForm /n
 
 ### Footer 
 
+
+## 2) Session
+
+### Navbar
+SessionButtonsContainer + SessionButtons /n
+ - State: session /n
+SessionFormContainer + EmailForm /n
+ - Route: /#/sign_up and /#/sign
+ - State: errors.session
+
+### Footer 
+
