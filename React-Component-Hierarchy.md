@@ -21,7 +21,7 @@ SessionFormContainer + EmailForm
 
 ### Footer 
 
-3) Workspace
+## 3) Workspace
 
 ### SidebarContainer
 CurrentUserContainer + CurrentUser
@@ -30,3 +30,11 @@ CurrentUserContainer + CurrentUser
  - State: channels
  - ChannelIndexItem
    -> State: channels[:id]
+
+
+## 4) Channel Sidebar
+
+ChannelSidebar
+ - ChannelShowContainer + ChannelShow
+   -> State: channels
+UserIndex
