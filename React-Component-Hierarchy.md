@@ -5,7 +5,7 @@
 SessionButtonsContainer + SessionButtons
  - State: session -> FrontPage
 EmailFormContainer + EmailForm
-- State: session - email
+ - State: session - email
 
 ### Footer 
 
@@ -30,7 +30,7 @@ CurrentUserContainer + CurrentUser
  - State: channels
  - ChannelIndexItem
 
-   -> State: channels[:id]
+   + State: channels[:id]
 
 
 ## 4) Channel Sidebar
@@ -39,5 +39,8 @@ CurrentUserContainer + CurrentUser
 
  - ChannelShowContainer + ChannelShow
 
-   -> State: channels
+   + State: channels
 UserIndex
+
+
+
