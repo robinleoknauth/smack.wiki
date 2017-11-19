@@ -1,4 +1,4 @@
-`{
+{
   payload: {
     channels: {
       1: {
@@ -52,7 +52,6 @@
       }
     }
   },
-
   ui: {
     dropdown: null,
     loading: true,
@@ -67,4 +66,4 @@
     },
     email: "lipsum@gmail.com",
   }
-}`
+}
