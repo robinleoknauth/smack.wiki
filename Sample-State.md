@@ -18,6 +18,7 @@
         name: 'loretipsum',
       }
     },
+
     users: {
       6: {
         id: 6,
@@ -35,6 +36,7 @@
         img_url: 'blabla'
       }
     },
+
     messages: {
       4: {
         id: 4,
@@ -52,12 +54,14 @@
       }
     }
   },
+
   ui: {
     dropdown: null,
     loading: true,
     modal: true,
     currentChannel: 1,
   }
+
   session: {
     currentUser: {
       id: 1,
