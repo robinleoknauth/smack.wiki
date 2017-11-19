@@ -29,6 +29,7 @@ CurrentUserContainer + CurrentUser
     -> ChannelIndexContainer + ChannelIndex
  - State: channels
  - ChannelIndexItem
+
    -> State: channels[:id]
 
 
@@ -37,5 +38,6 @@ CurrentUserContainer + CurrentUser
 ### ChannelSidebar
 
  - ChannelShowContainer + ChannelShow
+
    -> State: channels
 UserIndex
