@@ -2,10 +2,10 @@
 ## 1) Main page
 
 ### Navbar
-SessionButtonsContainer + SessionButtons /n
- - State: session -> FrontPage /n
-EmailFormContainer + EmailForm /n
-- State: session - email /n
+SessionButtonsContainer + SessionButtons
+ - State: session -> FrontPage
+EmailFormContainer + EmailForm
+- State: session - email
 
 ### Footer 
 
@@ -13,9 +13,9 @@ EmailFormContainer + EmailForm /n
 ## 2) Session
 
 ### Navbar
-SessionButtonsContainer + SessionButtons /n
- - State: session /n
-SessionFormContainer + EmailForm /n
+SessionButtonsContainer + SessionButtons
+ - State: session
+SessionFormContainer + EmailForm
  - Route: /#/sign_up and /#/sign
  - State: errors.session
 
