@@ -34,7 +34,8 @@ CurrentUserContainer + CurrentUser
 
 ## 4) Channel Sidebar
 
-ChannelSidebar
+### ChannelSidebar
+
  - ChannelShowContainer + ChannelShow
    -> State: channels
 UserIndex
