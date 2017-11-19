@@ -35,7 +35,6 @@
         img_url: 'blabla'
       }
     },
-
     messages: {
       4: {
         id: 4,
@@ -60,7 +59,6 @@
     modal: true,
     currentChannel: 1,
   }
-
   session: {
     currentUser: {
       id: 1,
