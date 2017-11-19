@@ -50,5 +50,6 @@ PATCH /api/channels/:channel_id -> subscribe user to channel
 ### DMs
 
 POST /api/messages - creates message
+
 DELETE /api/messages/:message_id - deletes message
 
