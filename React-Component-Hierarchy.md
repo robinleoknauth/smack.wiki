@@ -50,7 +50,7 @@ UserIndex
  - UserIndex
 
 
-### 6) Message Thread
+## 6) Message Thread
 
  - MessageThread + container
    + MessageIndex
