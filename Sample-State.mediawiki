@@ -1,6 +1,6 @@
 
 {
-  payload: {
+  entities: {
     channels: {
       1: {
         id: 1,
