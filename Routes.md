@@ -4,6 +4,7 @@
 ## Frontend Routes
 
 / -> root
+
 /sing_up -> sign up page
 
 /sign-in -> sign in page
